@@ -7,6 +7,7 @@ Developer who builds free, open-source tools and experiments — from PlayStatio
 - **[elnino-autoloader](https://github.com/eymenhuda/elnino-autoloader)** — offline ElNino WebKit autoloader installer for PS5 firmware 14.00–14.42 (fast jailbreak + Payload Manager handoff)
 - **[kstuff-ng-fastrace](https://github.com/eymenhuda/kstuff-ng-fastrace)** — PS5 FPKG patch install optimizations (~51s → ~20s)
 - **[PBS-Payload (fork)](https://github.com/eymenhuda/PBS-Payload)** / **[BFpilot (fork)](https://github.com/eymenhuda/BFpilot)** — PS5 streaming and file manager builds
+- **[android_kernel_GM_GM9PRO_sprout](https://github.com/eymenhuda/android_kernel_GM_GM9PRO_sprout)** — Linux/Android kernel source work for the GM9PRO (sprout) device
 - **[eymenhuda.github.io](https://eymenhuda.github.io/)** — personal portfolio
 
 ## Support my work ☕
